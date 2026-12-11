@@ -4,9 +4,9 @@ We build **Kheiron**, a 6-axis desktop robot arm you can 3D print, and the open 
 
 | Repository | What it is | License |
 |---|---|---|
+| [kheiron](https://github.com/Orbinel-Robotics/kheiron) | The robot: Fusion CAD, STL parts, URDF model, ESP32 firmware | CERN-OHL-S v2 (hardware), MIT (firmware) |
+| [orbinel-software](https://github.com/Orbinel-Robotics/orbinel-software) | Motion 3D simulator, Studio offline programming app, Parts tool generator | MIT |
 | [orbinel-ai](https://github.com/Orbinel-Robotics/orbinel-ai) | Computer vision, voice commands and LeRobot integration | MIT |
-
-More repositories (robot hardware and firmware, Motion simulator, Studio editor) are coming soon.
 
 - Website: [orbinel.it](https://orbinel.it)
 - Try the simulator: [orbinel.it/motion](https://orbinel.it/motion/)
